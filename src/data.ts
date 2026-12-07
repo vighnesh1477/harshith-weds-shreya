@@ -82,25 +82,24 @@ export const invitation = {
   },
 
   /** Photo carousel */
-  gallery: [
-    // TODO: DUMMY DATA — replace these sample images with the couple's photos.
-    {
-      src: '/images/gallery-bouquet.webp',
-      alt: 'Wedding floral arrangement',
-    },
-    {
-      src: '/images/gallery-1.webp',
-      alt: 'Wedding celebration',
-    },
-    {
-      src: '/images/gallery-2.webp',
-      alt: 'Wedding floral decoration',
-    },
-    {
-      src: '/images/gallery-4.webp',
-      alt: 'Wedding reception decoration',
-    },
-  ] as GalleryImage[],
+gallery: [
+  {
+    src: '/images/1.webp',
+    alt: 'Wedding photo',
+  },
+  {
+    src: '/images/2.webp',
+    alt: 'Wedding photo',
+  },
+  {
+    src: '/images/3.webp',
+    alt: 'Wedding photo',
+  },
+  {
+    src: '/images/4.webp',
+    alt: 'Wedding photo',
+  },
+] as GalleryImage[],
 
   countdownHeading: 'Counting Down to Forever',
 
